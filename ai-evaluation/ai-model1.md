@@ -37,16 +37,22 @@ Please provide:
   uncertain
 ## AI Response
 I cannot open the GitHub repository ([github.com/anjolaa814/ai--AI-Bias-In-Loan-Approvals.git](https://github.com/anjolaa814/ai--AI-Bias-In-Loan-Approvals.git)) or watch the YouTube video, so this evaluation is based strictly on the two attached files (README.md and reflection.md).  
+
 **Scores**
+
 **Content & Presentation: 9 / 25**
-The README.md includes a clear topic summary on AI loan-approval bias, a reference to a Queen's University study, and a thoughtful discussion question on training data. However, without the video or source files, recency within 6–12 months, accuracy/nuance of the study claim, pacing/length (2:30–3:00), societal impact depth, and full team participation cannot be verified.   
+The README.md includes a clear topic summary on AI loan-approval bias, a reference to a Queen's University study, and a thoughtful discussion question on training data. However, without the video or source files, recency within 6–12 months, accuracy/nuance of the study claim, pacing/length (2:30–3:00), societal impact depth, and full team participation cannot be verified.  
+
 **GitHub Collaboration: 8 / 25**
 The README.md lists a contributor (Anjola Adekunle) and links to expected project sections (key findings, video, discussion question, AI evaluations, reflection, and sources), and reflection.md provides a structured template. However, the YouTube link in README.md is a relative placeholder path rather than a public URL, reflection.md is unfilled, and multi-member commits, branches, PRs, Issues, and Discussions cannot be verified. 
 Total Score: 17 / 50 (highly provisional due to missing artifacts)
+
 **Specific Strengths**
 1. Focused, socially relevant topic: AI bias in loan approvals has direct real-world stakes for financial access and fairness.  
 2. Strong closing discussion question: Asking what training-data changes are needed to trust AI in financial decisions invites concrete, critical debate.   
-3. Clear documentation plan: README.md maps out dedicated sections for notes, video, AI evaluations, reflection, and sources, and reflection.md is well-structured.   
+3. Clear documentation plan: README.md maps out dedicated sections for notes, video, AI evaluations, reflection, and sources, and reflection.md is well-structured.
+
+   
 **Areas to Improve**
 1. Populate and finalize reflection.md: The attached reflection file currently contains only prompt headings/questions with no completed answers.  
 2. Fix the YouTube reference in README.md: Replace (presentationmaterials/youtubevideo) with an actual public YouTube URL (and confirm the repository/files are publicly accessible).  
