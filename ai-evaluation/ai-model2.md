@@ -63,7 +63,7 @@ Total Score: 25/50
      5. Use GitHub Discussions for team communication or peer responses.
 
 3. Strengthen the research and presentation evidence.
-     1.Clearly identify the publication date of the research supporting the topic.
+     1. Clearly identify the publication date of the research supporting the topic.
      2. Explain the real-world consequences of biased lending decisions.
      3. Include specific evidence and examples to support the findings.
      4. Ensure the presentation meets the 2:30–3:00-minute requirement.
