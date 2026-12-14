@@ -11,9 +11,9 @@ The automated borrower verification reduces errors by 60%.
 Using AI before a loan is approved can make the banks work 30 to 50% cheaper compared to fully manual processing. 
 Borrowers that receive a quick pre-approval notification with AI loan systems have a higher rate of completing their applications which leads to higher borrower satisafaction.
 Lenders in banks can have a faster turnaround form applciation to decision.
-
 Bias in loan decisions/Cons of AI loan Systems
-Fast decision making can make the AI loan system accidentally discriminate, mishandle private data, or miss important details making the lender responsible.
+## Cons of using AI loan models
+Fast decision making can make the AI loan system accidentally discriminate, mishandle private data, or miss important details.
 
 ## Study on AI loan officer gender-Bias
 Professors at Queen's university investigated on how AI behaves as loan officers(if they judge based on financial traits, gender or both). 
