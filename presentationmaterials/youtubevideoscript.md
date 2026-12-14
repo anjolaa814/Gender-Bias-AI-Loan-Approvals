@@ -7,9 +7,11 @@ Using AI in loan approvals also comes with risks. data privacy,  black box decis
 AI learns from past loan data, so if that data contains bias, the AI can learn it too. To see how this happens, researchers at Queen's University studied an AI acting as a loan officer. They wanted to know if it judges applicants by their finances, their gender, or both."
 
 ##slide 3
+
 They trained an AI model on a public dataset that recorded each applicant's finances, their gender, and whether they paid the loan back or defaulted. Then they ran two studies. In the first, gender was hidden from the AI. In the second, gender was revealed, to see whether that would make the AI more or less likely to discriminate against women."
 
 ##Slide 4
+
 In the first study,where the model could not see applicants gender, When the AI predicted who would repay, it looked at one factor:
 
 	-Patterns among people with similar financial features*
@@ -20,6 +22,7 @@ The result was that the AI wrongly flagged and rejected women. In the real world
 
 
 ##Slide 5
+
 So in the second study, it included the gender of each applicant and their financial features
 
 When the AI predicted who would repay, it now looked at two factors to make its prediction:
