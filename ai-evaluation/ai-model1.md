@@ -55,8 +55,9 @@ Total Score: 17 / 50 (highly provisional due to missing artifacts)
    
 **Areas to Improve**
 1. Populate and finalize reflection.md: The attached reflection file currently contains only prompt headings/questions with no completed answers.  
-2. Fix the YouTube reference in README.md: Replace (presentationmaterials/youtubevideo) with an actual public YouTube URL (and confirm the repository/files are publicly accessible).  
-3. Tighten factual framing in README.md: Clarify the exact publication date and scope of the cited Queen's University study, and verify whether it is a single-author submission or a multi-member team project.  
+2. Fix the YouTube reference in README.md: Replace (presentationmaterials/youtubevideo) with an actual public YouTube URL (and confirm the repository/files are publicly accessible).
+3. Tighten factual framing in README.md: Clarify the exact publication date and scope of the cited Queen's University study, and verify whether it is a single-author submission or a multi-member team project.
+   
 **Items That Could Not Be Verified (Uncertain Scores)**
 1. Live repository contents, folder structure, and file completeness outside README.md and reflection.md. 
 2. Commit history (whether all team members committed)Use of GitHub Issues, branches, pull requests, and Discussions
