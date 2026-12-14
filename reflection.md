@@ -71,6 +71,7 @@ How did AI help you (or not help you) while you were working on this project?
   3. Can you give a specific example? (What did you ask? What did it give you that was actually helpful?)
    - I asked Ai to explain an AI models though process when it wants to make a prediction but has learned two or more patterns from the training data.
 The response explained that AI models uses both patterns to make a prediciton but if one has a larger volume of data that the other one (feature dominance), then the model would lean more to use that pattern for that prediction.
+
 **B3. What Did Not Work Well**
 
   1. Were there any times the AI gave you incorrect, outdated, or unhelpful information? Give at least one specific example.
@@ -82,7 +83,8 @@ The response explained that AI models uses both patterns to make a prediciton bu
 **B4. Overall Reflection**
 
   1. How did using AI change the way your group worked on this project?
-     - 
+     
   2.  If you did a similar project next time, would you use AI the same way? Would you do anything differently?
-     - I would use Ai to doublecheck my work and 
-  3. What is the most important thing this experience taught you about AI as a tool?
+     - I would use Ai to doublecheck anything to add and no to rely on it for references and information
+  36. What is the most important thing this experience taught you about AI as a tool?
+     - AI is good for doublechecking work and explaining conplex concepts. 
