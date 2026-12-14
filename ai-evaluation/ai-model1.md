@@ -36,23 +36,23 @@ Please provide:
 - A list of anything you could not verify, so we know which scores are
   uncertain
 ## AI Response
-I cannot open the attached ZIP archive (ai--AI-Bias-In-Loan-Approvals-main.zip) to read its files, access the live GitHub repository, or watch the YouTube video. Only the archive's directory structure and file sizes are verifiable from the metadata provided. Because most rubric criteria require inspecting text or live GitHub/YouTube activity, the scores below are provisional and low-confidence.   
-Scores
-**Content & Presentation: 4 / 25**
-
-The folder layout shows planning artifacts (presentationmaterials/youtubevideoscript.md at 2,500 bytes, researchnotes/Anjola'sresearchnotes.md at 3,426 bytes, and reflection.md at 2,198 bytes), which suggests substantive drafting occurred, but recency, accuracy, clarity, runtime, societal framing, discussion question quality, and per-member video participation cannot be verified without reading the files or watching the video.
-
-**GitHub Collaboration:**
-
-The repository uses clear top-level folders (ai-evaluation, presentationmaterials, researchnotes, sources) and includes a README.md (810 bytes), though two evaluation files (ai-model1.md and ai-model2.md) are only 1 byte each. Commit history, branches, pull requests, Issues, Discussions, and README completeness cannot be verified from the ZIP metadata alone.  
-## Total Score: 10 / 50 (provisional; heavily constrained by unverifiable items)
-**Specific Strengths (Based on Metadata Only)**
-Clear folder organization: Separate directories for evaluation, presentation materials, research notes, and sources signal an attempt to structure project artifacts.
-Drafted narrative and reflection files: Non-trivial byte sizes for youtubevideoscript.md (2,500 bytes), researchnotes/Anjola'sresearchnotes.md (3,426 bytes), and reflection.md (2,198 bytes) indicate written preparation beyond placeholders.
-Presence of a README: A README.md file (810 bytes) is included at the root of the archive.
-**Specific Areas to Improve**
-Populate empty evaluation files: ai-evaluation/ai-model1.md and ai-evaluation/ai-model2.md are 1 byte each, which looks like stubs or accidental blank files.
-
-Verify tiny presentation files: presentationmaterials/youtubevideo.md (45 bytes) and presentationmaterials/slideshow.md (102 bytes) are very short; confirm they contain the intended links/notes and aren't truncated.
-
-Balance visible multi-member attribution: Only one contributor's name (Anjola) appears in the research notes and sources filenames, so make sure all teammates' work and commits are clearly documented.5
+I cannot open the GitHub repository ([github.com/anjolaa814/ai--AI-Bias-In-Loan-Approvals.git](https://github.com/anjolaa814/ai--AI-Bias-In-Loan-Approvals.git)) or watch the YouTube video, so this evaluation is based strictly on the two attached files (README.md and reflection.md).  
+**Scores**
+**Content & Presentation: 9 / 25**
+The README.md includes a clear topic summary on AI loan-approval bias, a reference to a Queen's University study, and a thoughtful discussion question on training data. However, without the video or source files, recency within 6–12 months, accuracy/nuance of the study claim, pacing/length (2:30–3:00), societal impact depth, and full team participation cannot be verified.   
+**GitHub Collaboration: 8 / 25**
+The README.md lists a contributor (Anjola Adekunle) and links to expected project sections (key findings, video, discussion question, AI evaluations, reflection, and sources), and reflection.md provides a structured template. However, the YouTube link in README.md is a relative placeholder path rather than a public URL, reflection.md is unfilled, and multi-member commits, branches, PRs, Issues, and Discussions cannot be verified. 
+Total Score: 17 / 50 (highly provisional due to missing artifacts)
+**Specific Strengths**
+1. Focused, socially relevant topic: AI bias in loan approvals has direct real-world stakes for financial access and fairness.  
+2. Strong closing discussion question: Asking what training-data changes are needed to trust AI in financial decisions invites concrete, critical debate.   
+3. Clear documentation plan: README.md maps out dedicated sections for notes, video, AI evaluations, reflection, and sources, and reflection.md is well-structured.   
+**Areas to Improve**
+1. Populate and finalize reflection.md: The attached reflection file currently contains only prompt headings/questions with no completed answers.  
+2. Fix the YouTube reference in README.md: Replace (presentationmaterials/youtubevideo) with an actual public YouTube URL (and confirm the repository/files are publicly accessible).  
+3. Tighten factual framing in README.md: Clarify the exact publication date and scope of the cited Queen's University study, and verify whether it is a single-author submission or a multi-member team project.  
+**Items That Could Not Be Verified (Uncertain Scores)**
+1. Live repository contents, folder structure, and file completeness outside README.md and reflection.md. 
+2. Commit history (whether all team members committed)Use of GitHub Issues, branches, pull requests, and Discussions
+3. Presence of complete sources (SOURCES.md), research notes, and AI evaluation files (ai-model1.md, ai-model2.md)
+4. Public YouTube video playback, runtime (2:30–3:00), organization, clarity, societal-impact explanation, and participation of all team membersExact recency (within 6–12 months) and technical accuracy of the cited study
