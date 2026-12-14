@@ -5,13 +5,6 @@ AI loans verifies the customer by matching their ID, checking the documents for 
 In addition to general lenders, lenders in banks also use AI models to improve processes, analyze data and improve customer service.
 Bank Lenders also can use it to reduce customer support wait times and offer services around the clock.
 
-How do AI loan systems work?
-APPLCIATION SUBMITTED:A person first submits their application. 
-DATA COLLECTION: The AI loan system then collects all the information from the application form, banks statements, outside records. They use character recognition to read the information and NLP processing to figure out what it means.
-VERIFICATION: AI loan system verifies the documents automatically.
-CREDIT ASSESSMENT: Then performs a credit assessment to analyze credit data.
-DECISION: After that the Ai Loans render decisions for simple applications instantly
-
 Benefits of using AI loan systems
 AI loans can reduce processing times from days to hours for standard applications. 
 The automated borrower verification reduces errors by 60%.
@@ -29,25 +22,14 @@ They trained an AI model with a public dataset that recorded applicants financia
 The training dataset contained applicants that showed that most men with similar traits to women would default. 
 
 (Regime 2 and 3): AI spotted that most applicants with certain variables(some occupations, job types, credit history) that had defaulted and associated everyone with those traits as high-risk. But in reality women in the real world share these traits more often so AI would wrongly flag female applicants and reject them.
-
+Why: AI models are built to minimize overall error them which causes then to tune more closely to patterns of the majority class
 (Regime 1): They did the second study with the gender revealed to see if the AI was less/more likely to discriminate. 
-They found that the AI predicted some based on the patterns of similar genders and their corresponding financial traits but more was predicted from just patterns in financial traits because volume of financial data was more compared so the gender data.
-Proxy: Because people with these traits are know to default, people with these traits 
-But the financial data was used predict outcomes less times than it was used in the study with gender hidden.
-
-This shows that forcing AI to be gender blind actually causes more discrimination than letting it see gender.
-With the gender revealed study, AI predicted based of the patterns of the gender and corresponding traits but because the volume of traits data was more compared to the gender data, the predictions were mostly based on traits that 
-
-This proves that AI lending decisions depends on whether the training data has feature dominance.
-If the data included wo
-
-If showing AI an applciant gender can't overpower large data of financial traits, what changes should we make to the data to trust AI with financial decisions
-
-Why are AI models gender biased?
+They found that the AI predicted each applicants based on the patterns of similar genders and their corresponding financial traits and from patterns in similar financial traits because volume of financial data was more compared so the gender data. The Model was still biased but less than when it didn't have the gender data
+why: Combining pattern of majority with similar traits and pattern of each gender and their majority traits to predict an applicants probability is the model minimizing overall error.
 
 
 Discussion questions 
-What changes should be made to the training data to trust AI models with financial decisions?
+What changes should be made to the training data to trust AI models with financial decisions?-
 
 
 
