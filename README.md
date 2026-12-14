@@ -3,7 +3,8 @@
    Nicholas Soong
 
   **Topic Summary:**
-  AI models can be trained 
+  Lenders use AI to speed up the whole loans life cycle. AI loan models can collect data, verify applicants, communicate with applicants , assess risks and make decisions. In the Queens University's study, the AI models proves that it is gender biased because it minimizes error by following the majority pattern in the training data.
+     
   
   **Key Findings:**
   (researchnotes/Anjola'sresearchnotes.md)
