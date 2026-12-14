@@ -1,8 +1,7 @@
 ##Slide 2
+
 AI models are used in loan approvals in four steps. they collect the applicant's data. Then they analyze the  credit data, verify the applicant's documents and render a decision."
 
-Part 2: Risks
-##Slide 2
 Using AI in loan approvals also comes with risks. data privacy,  black box decisions and  biased historical data
 
 AI learns from past loan data, so if that data contains bias, the AI can learn it too. To see how this happens, researchers at Queen's University studied an AI acting as a loan officer. They wanted to know if it judges applicants by their finances, their gender, or both."
