@@ -5,13 +5,13 @@ AI evaluating the group presentation
    Nicholas Soong
 
   Topic Summary
-  INCLUDE SUMMARY!!!
+  AI models can be trained 
   
   Key Findings
   (researchnotes/Anjola'sresearchnotes.md)
 
   Youtube Video
-  ADD URL!!!
+  (presentationmaterials/youtubevideo)
 
   Discussion Questions
   INLUDE END OF VIDEO!!!
@@ -22,7 +22,6 @@ AI evaluating the group presentation
 
   Reflection
   (reflection.md)
-*/
 
   Sources
   (SOURCES.md)
