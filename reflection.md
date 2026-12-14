@@ -3,23 +3,23 @@ What happened when you asked AI to grade your project?
 **A1.  AI Model 1 : — Summary**
   1. Which AI model did you use? (name and version if known) Gemini
   2. What score did it suggest for each category?
-    1. content and presentation:36%
-    2. github collaboration: 32%
+      1. content and presentation:36%
+      2. github collaboration: 32%
   3. What were its main strengths comments?
-    1. the topic was socially relevant
-    2. strong closing discussion
-    3. README.md file was well documented
+      1. the topic was socially relevant
+      2. strong closing discussion
+      3. README.md file was well documented
   4. What did it say you should improve?
-    1. populate the reflection.md file
-    2. change youtube reference to url instead of the folder and file it is in.
-  `3. clarify publication date of Queens Univeristy study article
+      1. populate the reflection.md file
+      2. change youtube reference to url instead of the folder and file it is in.
+      3.  clarify publication date of Queens Univeristy study article
      
 **A2. AI Model 2 — Summary**
   1. Which AI model did you use? (name and version if known) Copilot
   2. What score did it suggest for each category?
-    1. content and presentation:48%
-    2. github collaboration: 52%
-  3. What were its main strengths comments?
+     1. content and presentation:48%
+     2. 2. github collaboration: 52%
+  4. What were its main strengths comments?
     1. Topic is important and relevant
     2. folders are organized well
     3. the discussion question was thought provoking
