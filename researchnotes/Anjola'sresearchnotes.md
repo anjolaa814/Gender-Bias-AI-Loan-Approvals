@@ -1,4 +1,4 @@
-__Why do lenders use AI loan systems?__
+## Why do lenders use AI loan systems?
 Lenders can use AI to accelerate the loan lifecycle.
 AI loans collect and upload data from the customer and gathers its credit reports and bank transaction hsitory.
 AI loans verifies the customer by matching their ID, checking the documents for forgery and flags fraud patterns. AI loan systems have conversations with applicant (chatbots) to communicate with applicants during loan approval process. AI lenders estimate how likely the borrower is to repay by finding patterns in past loan data and provides a risk score or gives an automated decisions.
