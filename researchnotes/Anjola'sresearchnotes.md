@@ -30,7 +30,7 @@ They found that the AI predicted each applicants based on the patterns of simila
 
 
 ## Discussion questions 
-What changes should be made to the training data to trust AI models with financial decisions?-
+What changes should be made to the training data to trust AI models with financial decisions?
 
 
 
