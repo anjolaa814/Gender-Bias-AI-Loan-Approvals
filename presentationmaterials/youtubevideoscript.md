@@ -1,8 +1,8 @@
-#Slide 2
+##Slide 2
 AI models are used in loan approvals in four steps. they collect the applicant's data. Then they analyze the  credit data, verify the applicant's documents and render a decision."
 
 Part 2: Risks
-#slide 2
+##Slide 2
 Using AI in loan approvals also comes with risks. data privacy,  black box decisions and  biased historical data
 
 AI learns from past loan data, so if that data contains bias, the AI can learn it too. To see how this happens, researchers at Queen's University studied an AI acting as a loan officer. They wanted to know if it judges applicants by their finances, their gender, or both."
@@ -34,6 +34,6 @@ The result was that the AI was still biased against women, but less biased than 
 
 ##Slide 6
 The reason for the AI models biased 6decision is 9/that it is built to make the fewest mistakes overall. So it follows the most common patterns it sees, and that can still treat6666 some groups unfairly.
-33
-#Slide
+
+##Slide7
 we have seen why ai is biased and how it comes to its conclusion so [disscution question refer to video and notes]
