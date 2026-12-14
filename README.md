@@ -4,17 +4,17 @@ AI evaluating the group presentation
    Aayan Bhandari
    Nicholas Soong
 
-  Topic Summary
+  ###Topic Summary
   AI models can be trained 
   
-  Key Findings
+  ###Key Findings
   (researchnotes/Anjola'sresearchnotes.md)
 
   Youtube Video
   (presentationmaterials/youtubevideo)
 
   Discussion Questions
-  INLUDE END OF VIDEO!!!
+  What changes should be made to the training data to trust AI models with financial decisions?
 
   AI Evaluation
   (ai-evaluation/ai-model1.md)
